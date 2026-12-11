@@ -30,10 +30,5 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "solidus_core", [">= 4.6", "< 5"]
-  spec.add_dependency "solidus_support", ">= 0.12"
-
-  spec.add_development_dependency "rake"
-  spec.add_development_dependency "rspec-rails"
-  spec.add_development_dependency "solidus_dev_support"
-  spec.add_development_dependency "webmock"
+  spec.add_dependency "solidus_support", "~> 0.12"
 end

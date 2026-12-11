@@ -30,7 +30,10 @@ else
 end
 
 group :development, :test do
+  gem "rake"
+  gem "rspec-rails"
   gem "solidus_dev_support"
+  gem "webmock"
 end
 
 gemspec
